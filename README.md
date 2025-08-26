@@ -98,11 +98,7 @@ Place your CSV in a folder named `dataset/` (see structure below).
 
 \## 📂 Project Structure
 
-
-
 ---
-
-
 
 \## 🚀 How to Run
 
@@ -140,10 +136,17 @@ Markdown reference:
 
 ```markdown
 
-!\[Sales Forecast Demo](images/demo.png)
+!\Sales Forecast 
+## 📊 Demo
 
+### 1️⃣ Forecast Plot
+![Forecast Plot](images/forecast_plot.png)
 
+### 2️⃣ Example Output
+![Example Output](images/example_output.png)
 
+### 3️⃣ Dataset Preview
+![Dataset Preview](images/data_preview.png)
 
 
 📝 Example Output:-
@@ -165,36 +168,19 @@ P6: 602
 MAE: 42.7 | RMSE: 55.3 | MAPE: 6.1%
 
 
-
-
-
 🚀 Future Improvements
-
-
 
 * Grid-search hyperparameters for better accuracy
 
-
-
 * Compare multiple models (ARIMA/ETS/Prophet/LightGBM)
 
-
-
 * Add holiday/seasonality features
-
-
 
 * Ship a Streamlit app for quick interactive forecasts
 
 
 
-
-
 👤 Author
-
-
-
 \*\*\*Krishna\*\*\*
-
 GitHub: kr368
 
